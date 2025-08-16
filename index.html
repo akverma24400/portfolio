@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="mediaqueries.css" />
+  </head>
+  <body>
+    <nav id="nav">
+      <div class="logo">Akash Verma</div>
+      <div>
+        <ul class="info">
+          <li><a href="#about">About</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+    <nav id="hamburger-nav">
+      <div class="logo">Akash Verma</div>
+      <div class="hamburger-menu">
+        <div class="hamburger-icon" onclick="toggleMenu()">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+
+        <div class="menu-links">
+          <li><a href="#about" onclick="toggleMenu()">About</a></li>
+          <li><a href="#experience" onclick="toggleMenu()">Experience</a></li>
+          <li><a href="#projects" onclick="toggleMenu()">Projects</a></li>
+          <li><a href="#contact" onclick="toggleMenu()">Contact</a></li>
+        </div>
+      </div>
+    </nav>
+
+    <section class="container">
+      <div  class=" child profile_pic">
+        <img
+          class="akashpic"
+          src="assets/akash2.JPG"
+          alt="Akash Verma Profile Picture"
+        />
+      </div>
+
+      <div class="child profile_text">
+        <p class="p1">Hello I'm</p>
+        <h1 class="akash">Akash Verma</h1>
+        <p id="element1" class="p2">Web Developer</p>
+        <div class="btnContainer">
+          <button
+            class="btn btn-color1"
+            onclick="window.open('./assets/Akash Resume2025.pdf')"
+          >
+            Download CV
+          </button>
+          <button class="btn btn-color2" onclick="location.href = './#contact'">
+            Contact Info
+          </button>
+        </div>
+
+        <div class="socialmedia">
+          <img
+            class="icon"
+            src="assets/linkedin.png"
+            alt="My LinkedIn Profile"
+            onclick="location.href = 'https:/linkedin.com/in/akash-verma-2ab99324b/'"
+          />
+
+          <img
+            class="icon"
+            src="assets/github.png"
+            alt="My LinkedIn Profile"
+            onclick="location.href = 'https:/github.com/akverma24400'"
+          />
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="container2">
+      <div class="know-more">
+        <p class="text-p">Get To Know More</p>
+      <h1 class="about-me">About Me</h1>
+      </div>
+
+      <div class="child container2-info">
+        <div class="img-info">
+          <div class="img-container">
+            <img src="assets/homeImage.png" alt="" />
+          </div>
+
+          <div class="child info-container">
+            <div class="experience">
+              <div class="expcomm exp1">
+                <img class="icon-exp" src="assets/experience.png" alt="" />
+                <h1>Experience</h1>
+                <p>
+                  01+ year <br />
+                  Web Development
+                </p>
+              </div>
+              <div class="expcomm exp2">
+                <img class="icon-exp" src="assets/education.png" alt="" />
+                <h1>Education</h1>
+                <p>
+                  <ul class="textcolor">
+                    <li>BCA Graduated</li>
+                    <li>MCA Persuing</li>
+                  </ul>
+                   
+                
+                </p>
+                
+              </div>
+            </div>
+            <div class="exp-info">
+              <p>
+                Welcome! I'm Akash Verma, a full-stack developer dedicated to
+                crafting exceptional digital experiences. I specialize in
+                responsive, user-friendly websites and web applications,
+                utilizing technologies like HTML, CSS, JavaScript, and React.js.
+                With expertise in frontend and backend technologies, including
+                Node.js, Express.js, MongoDB, and SQL Thank you for your
+                interest—I look forward to creating something amazing together!
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <img
+        class="arrow"
+        src="assets/arrow.png"
+        alt="Arror icon"
+        onclick="location.href='./#experience'"
+      />
+    </section>
+
+    <section id="experience" class="education">
+      <p class="text-p">Explore My</p>
+      <h1 class="about-me">Experience</h1>
+
+      <div class="education-detail">
+        <div class="about-containers">
+          <div class="detail-containers">
+            <h2 class="education-subtitle">Frontend Development</h2>
+            <div class="article-container">
+              <article>
+                <img
+                  class="icons"
+                  src="assets/checkmark.png"
+                  alt="Experience-icon"
+                />
+                <div>
+                  <h3>HTML</h3>
+                  <p>Experienced</p>
+                </div>
+              </article>
+              <article>
+                <img
+                  class="icons"
+                  src="assets/checkmark.png"
+                  alt="Experience-icon"
+                />
+                <div>
+                  <h3>CSS</h3>
+                  <p>Experienced</p>
+                </div>
+              </article>
+              <article>
+                <img
+                  class="icons"
+                  src="assets/checkmark.png"
+                  alt="Experience-icon"
+                />
+                <div>
+                  <h3>JavaScript</h3>
+                  <p>Intermediate</p>
+                </div>
+              </article>
+              <article>
+                <img
+                  class="icons"
+                  src="assets/checkmark.png"
+                  alt="Experience-icon"
+                />
+                <div>
+                  <h3>TypeScript</h3>
+                  <p>Basic</p>
+                </div>
+              </article>
+              <article>
+                <img
+                  class="icons"
+                  src="assets/checkmark.png"
+                  alt="Experience-icon"
+                />
+                <div>
+                  <h3>Bootstrap</h3>
+                  <p>Basic</p>
+                </div>
+              </article>
+            </div>
+          </div>
+          <div class="detail-containers">
+            <h2 class="education-subtitle">Backend Development</h2>
+            <div class="article-container">
+              <article>
+                <img
+                  class="icons"
+                  src="assets/checkmark.png"
+                  alt="Experience-icon"
+                />
+                <div>
+                  <h3>MongoDB</h3>
+                  <p>Intermediate</p>
+                </div>
+              </article>
+              <article>
+                <img
+                  class="icons"
+                  src="assets/checkmark.png"
+                  alt="Experience-icon"
+                />
+                <div>
+                  <h3>Node jS</h3>
+                  <p>Basic</p>
+                </div>
+              </article>
+              <article>
+                <img
+                  class="icons"
+                  src="assets/checkmark.png"
+                  alt="Experience-icon"
+                />
+                <div>
+                  <h3>Express jS</h3>
+                  <p>Basic</p>
+                </div>
+              </article>
+              <article>
+                <img
+                  class="icons"
+                  src="assets/checkmark.png"
+                  alt="Experience-icon"
+                />
+                <div>
+                  <h3>Java</h3>
+                  <p>Intermediate</p>
+                </div>
+              </article>
+              <article>
+                <img
+                  class="icons"
+                  src="assets/checkmark.png"
+                  alt="Experience-icon"
+                />
+                <div>
+                  <h3>SQL</h3>
+                  <p>Intermediate</p>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+      <img
+        class="arrow"
+        src="assets/arrow.png"
+        alt="Arror icon"
+        onclick="location.href='./#projects'"
+      />
+    </section>
+
+    <section id="projects" class="projects">
+      <p class="text-p">Browse My Recent</p>
+      <h1 class="about-me">Projects</h1>
+
+      <div class="project-container">
+        <div class="projectstyle project1">
+          <div class="project1img">
+            <img src="assets/project-1.jpg" alt="" />
+          </div>
+          <h3 class="project-title">Project One</h3>
+
+          <div class="project-btn">
+            <button>GitHub</button>
+            <button onclick="location.href = 'https:/spotifyclonebyakash.freewebhostmost.com/'">Live Demo</button>
+            
+          </div>
+        </div>
+        <!-- <div class="projectstyle project2">
+          <div class="project1img">
+            <img src="assets/project-1.png" alt="" />
+          </div>
+          <h3 class="project-title">Project One</h3>
+
+          <div class="project-btn">
+            <button>GitHub</button>
+            <button>Live Demo</button>
+          </div>
+        </div>
+        <div class="projectstyle project3">
+          <div class="project1img">
+            <img src="assets/project-1.png" alt="" />
+          </div>
+          <h3 class="project-title">Project One</h3>
+
+          <div class="project-btn">
+            <button>GitHub</button>
+            <button>Live Demo</button>
+          </div>
+        </div>
+      </div> -->
+      <img
+        class="arrow"
+        src="assets/arrow.png"
+        alt="Arror icon"
+        onclick="location.href='./#contact'"
+      />
+    </section>
+
+    <section id="contact" class="social">
+      <p class="text-p">Get in Touch</p>
+      <h1 class="about-me">Contact Me</h1>
+      <div class="contact-info-upper-container">
+        <div class="contact-info-container">
+          <img
+            id="email-icon"
+            class="icons contact-icon"
+            src="assets/email.png"
+            alt="Email icon"
+          />
+          <p>
+            <a href="mailto:akverma24400@gmail.com">akverma24400@gmail.com</a>
+          </p>
+        </div>
+        <div class="contact-info-container">
+          <img
+            class="icons contact-icon"
+            src="assets/linkedin.png"
+            alt="LinkedIn icon"
+          />
+          <p>
+            <a href="https://www.linkedin.com/in/akash-verma-2ab99324b/"
+              >LinkedIn</a
+            >
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <nav>
+        <div class="nav-links-container">
+          <ul class="info">
+            <li><a href="#about">About</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+      </nav>
+      <p>Akash Verma &#169; 2024. Open to work.</p>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
